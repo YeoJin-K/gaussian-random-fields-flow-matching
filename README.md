@@ -138,5 +138,3 @@ The conditional flow matching and DiT implementation is adapted from [MIT 6.S184
 - Holderrieth, P., & Erives, E. (2026). [*Introduction to Flow Matching and Diffusion Models*](https://arxiv.org/abs/2506.02070).
 - Peebles, W., & Xie, S. (2023). [*Scalable Diffusion Models with Transformers*](https://arxiv.org/abs/2212.09748). ICCV.
 - [Lucidrains, denoising-diffusion-pytorch](https://github.com/lucidrains/denoising-diffusion-pytorch), referenced by the original Fourier encoder implementation.
-
-ChatGPT was used as a learning assistant for conceptual explanations, implementation guidance, debugging, and documentation feedback.
