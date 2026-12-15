@@ -139,7 +139,7 @@ The conditional flow matching and DiT implementation is adapted from [MIT 6.S184
 - Peebles, W., & Xie, S. (2023). [*Scalable Diffusion Models with Transformers*](https://arxiv.org/abs/2212.09748). ICCV.
 - [Lucidrains, denoising-diffusion-pytorch](https://github.com/lucidrains/denoising-diffusion-pytorch), referenced by the original Fourier encoder implementation.
 
-- ## Third-Party Licenses
+## Third-Party Licenses
 
 This implementation incorporates and adapts code
 distributed under the MIT License.
